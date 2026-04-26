@@ -5,25 +5,13 @@ Corresponding code to the paper "Finding Needles in a Moving Haystack: Prioritiz
 
 ## Installation
 The following libraries are required.
-
-- Python 3.6
-- Tensorflow 1.13
-- Scikit-learn
-- Matplotlib
-- Scipy
-- Pandas
-- imbalanced-learn
-
-Quick install (recommended in a virtual environment):
-
-```
-python -m venv venv
-venv\Scripts\activate    # Windows
-# or: source venv/bin/activate    # macOS / Linux
-pip install -r requirements.txt
-```
-
-Note: For TensorFlow you can choose the CPU or GPU package as appropriate for your system (e.g., `tensorflow==1.13.1` or the matching `tensorflow-gpu` build).
+* Python 3.6
+* Tensorflow 1.13
+* Scikit-learn
+* Matplotlib
+* Scipy
+* Pandas
+* imbalanced-learn 
 
 ## Datasets
 [Credit Card Fraud Detection](https://www.kaggle.com/mlg-ulb/creditcardfraud) and [CICIDS2017 Dataset](https://www.unb.ca/cic/datasets/ids-2017.html).
@@ -78,4 +66,3 @@ python double_oracle.py [dataset] [def_budget] [adv_budget] [n_experiment]
   year={2020}
 }
 ```
-# cs-f317-paper4
